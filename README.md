@@ -1,48 +1,60 @@
-hi, i'm [Ogy Cangoz](https://myportfoliobucket-ogyworld.s3.amazonaws.com/my_portfolio/index.html), a passionate end to end developer and data engineer from the greater NYC region.
+### Hi, I'm Ogy Cangoz 👋
 
-i am also an open-source enthusiast and maintainer. i learned a lot from the open-source community and i love how collaboration and knowledge sharing happened through open-source.
+**Senior Analytics Engineer at Warner Bros. Discovery** · New York City Metro
 
+I build AI-driven analytics products, scalable data platforms and experimentation frameworks for high-volume ad tech, across brands like HBO Max, CNN and Bleacher Report. My work sits where data engineering meets ad tech: trusted datasets, clear metrics, and AI shipped to real users.
 
-  <img align="right" alt="GIF" src="https://github.com/ogyWorldz/ogyWorldz/blob/main/code.gif" width="500" height="340" />
-  
-- 💼 want to get to know me and have a chat? [email](mailto:ocangoz2@gmail.com) :)
-- 💬 ask me about anything, i am happy to help;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ocangoz-0A66C2?style=flat-square)](https://www.linkedin.com/in/ocangoz)
+[![Email](https://img.shields.io/badge/Email-ocangoz2%40gmail.com-181717?style=flat-square&logo=gmail)](mailto:ocangoz2@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ogy--site-d4ff3a?style=flat-square&logo=nextdotjs&logoColor=black&labelColor=181717)](https://github.com/OgyCan8163/ogy-site)
 
+---
 
-📊 **this is what my day to day looks like:**
-<!--START_SECTION:waka-->
+#### 📈 Selected impact
 
-```txt
-Snowflake      ██████░░░░░░░░░░░░░░   25 %
-Looker         ██████░░░░░░░░░░░░░░   25 %
-Databricks     ██████░░░░░░░░░░░░░░   25 %
-Airflow        █████░░░░░░░░░░░░░░░   15 %
-Docker         ███░░░░░░░░░░░░░░░░░   10 %
-```
+| | |
+|---|---|
+| **~$900K** | annual Snowflake spend cut through warehouse optimization |
+| **55%** | faster ETL on priority pipelines |
+| **10K+** | answers served by an internal LLM assistant in its first year |
+| **399** | Looker dashboards migrated with zero loss |
 
-**Professional GitHub averages about 65+ commits per year. I average 250+ per year**
+#### 🛠️ What I work on
 
+- **Scalable platforms:** cloud pipelines and dimensional models tuned for cost and speed
+- **Trusted metrics:** metric standards, data quality, observability and governance
+- **AI in production:** LLM assistants, anomaly detection and automated insight on clean data
+- **Measurement:** A/B testing, causal measurement, attribution and forecasting
 
-**languages and tools:**  
+#### 🚀 Featured project
 
-![Snowflake](https://img.shields.io/badge/-Snowflake-181717?style=flat-square&logo=snowflake)
-![Looker](https://img.shields.io/badge/-Looker-181717?style=flat-square&logo=looker)
-![Airflow](https://img.shields.io/badge/-Airflow-181717?style=flat-square&logo=Airflow)
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)
-![Databricks](https://img.shields.io/badge/-Databricks-181717?style=flat-square&logo=databricks)
-![Confluence](https://img.shields.io/badge/-Confluence-181717?style=flat-square&logo=Confluence)
-![Django](https://img.shields.io/badge/-Django-181717?style=flat-square&logo=Django)
-![Workday](https://img.shields.io/badge/-Workday-181717?style=flat-square&logo=Workday)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-black?style=flat-square&logo=google-cloud)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
+**[ogy-site](https://github.com/OgyCan8163/ogy-site)**: my personal portfolio, built with Next.js 16, TypeScript and Tailwind CSS. It includes an AI chat assistant (my golden retriever, Nellie) that answers questions about my career, using a streaming API route on OpenRouter with input validation and rate limiting.
 
+#### 🧰 Tech stack
 
-**My static resume (sorry not always up to date but you get the gist): [Resume](https://myportfoliobucket-ogyworld.s3.amazonaws.com/my_portfolio/index.html)**
+**Data & cloud**  
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-**Oops, this is my professional github account. Check out my personal here: [ogywrld](https://github.com/ogyWorldz?tab=overview&from=2022-12-01&to=2022-12-31)**
+**Languages & engineering**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Analytics & BI**  
+![Looker](https://img.shields.io/badge/Looker%20%2F%20LookML-4285F4?style=flat-square&logo=looker&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square)
+![Google Ad Manager](https://img.shields.io/badge/Google%20Ad%20Manager-4285F4?style=flat-square&logo=google&logoColor=white)
+
+---
+
+💬 Happy to talk data platforms, ad tech measurement or AI in analytics. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/ocangoz) or [email](mailto:ocangoz2@gmail.com).
+
+<sub>Personal projects and experiments live on [@ogyWorldz](https://github.com/ogyWorldz).</sub>
