@@ -6,7 +6,7 @@ I build AI-driven analytics products, scalable data platforms and experimentatio
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ocangoz-0A66C2?style=flat-square)](https://www.linkedin.com/in/ocangoz)
 [![Email](https://img.shields.io/badge/Email-ocangoz2%40gmail.com-181717?style=flat-square&logo=gmail)](mailto:ocangoz2@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ogy--site-d4ff3a?style=flat-square&logo=nextdotjs&logoColor=black&labelColor=181717)](https://github.com/OgyCan8163/ogy-site)
+[![Website](https://img.shields.io/badge/Website-oguzcangoz.com-d4ff3a?style=flat-square&labelColor=181717)](https://www.oguzcangoz.com)
 
 ---
 
@@ -28,7 +28,7 @@ I build AI-driven analytics products, scalable data platforms and experimentatio
 
 #### 🚀 Featured project
 
-**[ogy-site](https://github.com/OgyCan8163/ogy-site)**: my personal portfolio, built with Next.js 16, TypeScript and Tailwind CSS. It includes an AI chat assistant (my golden retriever, Nellie) that answers questions about my career, using a streaming API route on OpenRouter with input validation and rate limiting.
+**[oguzcangoz.com](https://www.oguzcangoz.com)** ([source](https://github.com/OgyCan8163/ogy-site)): my personal portfolio, built with Next.js 16, TypeScript and Tailwind CSS. It includes an AI chat assistant (my golden retriever, Nellie) that answers questions about my career, using a streaming API route on OpenRouter with input validation and rate limiting.
 
 #### 🧰 Tech stack
 
