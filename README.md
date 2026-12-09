@@ -1,8 +1,8 @@
 ### Hi, I'm Ogy Cangoz 👋
 
-**Staff Data & Analytics Engineer** · New York City Metro · 🟢 Open to Staff-level roles
+**Senior Analytics Engineer** · New York City Metro · 🟢 Open to Staff-level roles
 
-Most recently Senior Analytics Engineer at **Warner Bros. Discovery** (2020–2026), where I built AI-driven analytics products, scalable data platforms and experimentation frameworks for high-volume ad tech, across brands like HBO Max, CNN and Bleacher Report. My work sits where data engineering meets ad tech: trusted datasets, clear metrics, and AI shipped to real users.
+Most recently at **Warner Bros. Discovery** (2020–2026), where I built AI-driven analytics products, scalable data platforms and experimentation frameworks for high-volume ad tech, across brands like HBO Max, CNN and Bleacher Report. My work sits where data engineering meets ad tech: trusted datasets, clear metrics, and AI shipped to real users.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ocangoz-0A66C2?style=flat-square)](https://www.linkedin.com/in/ocangoz)
 [![Email](https://img.shields.io/badge/Email-ocangoz2%40gmail.com-181717?style=flat-square&logo=gmail)](mailto:ocangoz2@gmail.com)
